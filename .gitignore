@@ -27,6 +27,7 @@ env/
 config.json
 # Tile cache — can be large, regenerated automatically
 .map_cache.db
+.geo_cache*.db
 # Runtime log — written to project root, never commit
 app.log
 # Route history — user specific, auto-created, do not commit
